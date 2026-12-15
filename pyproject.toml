@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "web-vla-robotwin"
+version = "0.1.0"
+description = "Web-VLA training and evaluation suite for RoboTwin 2.0 and XPolicyLab"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["starVLA*", "web_vla*", "examples*"]
+
+[tool.setuptools.package-data]
+web_vla = ["assets/paligemma2_3b_mix_224/*"]

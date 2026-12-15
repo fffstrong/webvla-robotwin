@@ -1,0 +1,12 @@
+name: web-vla
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - ffmpeg
+  - git
+  - pip
+  - pip:
+      - -r requirements.txt
+      - -e .
